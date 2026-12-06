@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <radialGradient id="g3" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#5B1424"/>
+      <stop offset="60%" stop-color="#1D060D"/>
+      <stop offset="100%" stop-color="#0A0205"/>
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#g3)"/>
+  <polygon points="540,360 880,960 540,1260 200,960" fill="none" stroke="#FF4D8D" stroke-width="5" opacity="0.3"/>
+  <polygon points="540,460 780,960 540,1160 300,960" fill="none" stroke="#FFD43B" stroke-width="3" opacity="0.32"/>
+</svg>

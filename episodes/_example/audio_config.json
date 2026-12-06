@@ -1,0 +1,42 @@
+{
+  "episode_id": "_example",
+  "vo_path": "vo.wav",
+  "srt_path": "vo.srt",
+  "assets_dir": "assets",
+  "clips_dir": "assets/clips",
+  "master_out": "master_audio.wav",
+  "sync_out": "timeline_sync.json",
+  "captions_out": "captions.json",
+  "gap_thresh_ms": 230,
+  "gap_target_ms": 135,
+  "splice_pad_ms": 70,
+  "target_lufs": -16,
+  "fps": 30,
+  "interrupts": [
+    {
+      "clip_id": "int_01_archive_clip",
+      "after_cue": 5,
+      "source": "03_archive_clip.mp4",
+      "ss": 0.0,
+      "dur": 2.5,
+      "kind": "interrupt",
+      "caption_text": "ตัวอย่างคำพูดจากคลิปจริง",
+      "label": "แทรกคลิปจริง #1"
+    },
+    {
+      "clip_id": "int_02_meme_hit",
+      "after_cue": 12,
+      "source": "05_meme_clip.mp4",
+      "ss": 1.2,
+      "dur": 1.0,
+      "kind": "meme",
+      "caption_text": "BOOM!",
+      "label": "มีมกระแทกจอ #1",
+      "post_cue_silence_ms": 150
+    }
+  ],
+  "highlight_terms": [
+    "คำสำคัญ1",
+    "คำสำคัญ2"
+  ]
+}

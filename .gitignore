@@ -1,0 +1,24 @@
+# Dependencies & build outputs
+node_modules/
+video-editor/node_modules/
+video-editor/build/
+video-editor/.remotion/
+out/
+
+# OS & Python cache
+.DS_Store
+__pycache__/
+**/__pycache__/
+*.pyc
+**/.tmp_audio/
+
+# Heavy episode-specific media & synced public copies (keep _example, demo SVGs & base SFX!)
+episodes/*/*.wav
+episodes/*/*.mp4
+episodes/*/master_audio.wav
+episodes/*/timeline_sync.json
+episodes/*/captions.json
+episodes/*/assets/
+!episodes/_example/
+!episodes/_example/**
+video-editor/public/episodes/
